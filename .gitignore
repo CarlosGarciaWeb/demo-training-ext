@@ -1,0 +1,22 @@
+# License signing key — NEVER commit this. Anyone holding it can mint keys,
+# and a public repo keeps it in history forever even after a later delete.
+license-private.jwk
+
+# Internal working docs. This repo is public, and the point of that is "read
+# the source yourself" — which is served by README.md, PRIVACY.md, LICENSE and
+# the code, not by these. They hold pricing not yet announced, revenue
+# expectations, personal tax position and scratch notes, none of which a user
+# needs and some of which isn't theirs to read.
+#
+# Note this is a separate question from what ships in the store zip; that list
+# lives in STORE_SUBMISSION.md.
+SUPPORT_PLAN.md
+TODO.md
+INFO.MD
+STORE_SUBMISSION.md
+RECORDING_BRAINSTORM.md
+ROADMAP.md
+LICENSING_EXPLAINED.md
+
+.DS_Store
+node_modules/

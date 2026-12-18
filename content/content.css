@@ -1,0 +1,57 @@
+/* Demo Training — picker overlay (tooltip styles live inside its shadow DOM). */
+
+.__db-picker-box {
+  position: fixed;
+  z-index: 2147483646;
+  pointer-events: none;
+  display: none;
+  border: 2px solid #4f8ef7;
+  background: rgba(79, 142, 247, 0.12);
+  border-radius: 2px;
+  /* A thin white edge outside the blue, so the box still reads over dark
+     photos and blue backgrounds, not just on white. */
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.9);
+  transition: left 0.05s ease-out, top 0.05s ease-out,
+    width 0.05s ease-out, height 0.05s ease-out;
+}
+
+/* The rubber band for marking an area. Separate from .__db-picker-box on
+   purpose: that one's 50ms transition is right for snapping between elements
+   and would make a band visibly lag the cursor.
+   It has to be unmistakable on any page, and a thin blue line was not — on a
+   photo it all but disappeared. So, like a screenshot tool, everything
+   OUTSIDE the band dims (the huge spread shadow) and the inside stays bright,
+   edged white then blue so the edge reads on light and dark alike. */
+.__db-picker-region {
+  position: fixed;
+  z-index: 2147483647;
+  pointer-events: none;
+  display: none;
+  border: 2px solid #fff;
+  outline: 2px solid #4f8ef7;
+  background: transparent;
+  border-radius: 1px;
+  box-shadow: 0 0 0 100vmax rgba(15, 23, 42, 0.45);
+}
+
+.__db-picker-label {
+  position: fixed;
+  z-index: 2147483647;
+  pointer-events: none;
+  display: none;
+  background: #1f2937;
+  color: #fff;
+  font: 600 12px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  padding: 4px 9px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  border-radius: 4px;
+  max-width: 60vw;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.__db-picking,
+.__db-picking * {
+  cursor: crosshair !important;
+}
