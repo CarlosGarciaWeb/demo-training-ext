@@ -91,7 +91,7 @@ Demo Training is **source-available** under the
   schools and universities, and for nonprofits and public bodies.
 - **At work, free for a 30-day evaluation.** After that, a business or a person
   doing paid work with it needs a **business licence**.
-- **Each version becomes open source** (GPL-3.0-or-later) three years after it
+- **Each version becomes open source** (GPL-3.0-or-later) two years after it
   is released. If development ever stopped, the whole tool would end up open
   source.
 

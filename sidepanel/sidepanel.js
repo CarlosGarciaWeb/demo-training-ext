@@ -2852,7 +2852,7 @@ function renderHelp() {
       Source-available under the <b>Business Source License 1.1</b>: free for
       personal, educational and nonprofit use, and for a 30-day evaluation at
       work; after that, work use needs a business license. Each version becomes
-      GPL-3.0-or-later three years after its release. Provided as is, with no
+      GPL-3.0-or-later two years after its release. Provided as is, with no
       warranty. The full license ships in the extension as <code>LICENSE</code>.<br />
       <a id="help-source" href="#">Source code on GitHub</a>
     </div>
