@@ -126,6 +126,9 @@ Copyright (C) 2026 Carlos Garcia. Licensed under the Business Source License
 changes to GPL-3.0-or-later, are in [LICENSE](LICENSE). Provided "as is",
 without warranty of any kind.
 
+One file is the exception: `shared/bridge.js`, the connection to Call Helper,
+is under the MIT License, so the same file can ship in both extensions.
+
 The name "Demo Training" and the icons are **not** covered by the licence.
 
 Contact: carlos@cgdigitalpr.com

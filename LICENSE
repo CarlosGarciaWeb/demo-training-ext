@@ -3,7 +3,9 @@ Business Source License 1.1
 Parameters
 
 Licensor:             Carlos Garcia
-Licensed Work:        Demo Training, every version released by the Licensor.
+Licensed Work:        Demo Training, every version released by the Licensor,
+                      except the file shared/bridge.js, which is under the
+                      MIT License as stated in that file.
                       The Licensed Work is (c) 2026 Carlos Garcia.
 Additional Use Grant: You may make production use of the Licensed Work, free
                       of charge:
