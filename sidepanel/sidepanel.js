@@ -2863,7 +2863,7 @@ function renderHelp() {
   // panel is our about box.
   div.querySelector('#help-source').addEventListener('click', (e) => {
     e.preventDefault();
-    chrome.tabs.create({ url: 'https://github.com/CarlosGarciaWeb/demo-extension' });
+    chrome.tabs.create({ url: 'https://github.com/CarlosGarciaWeb/demo-training-ext' });
   });
   // Licence status lives in Help rather than the main UI — it's a thing you go
   // looking for once, not something that needs to sit on screen.

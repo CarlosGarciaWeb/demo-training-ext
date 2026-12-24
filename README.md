@@ -74,7 +74,7 @@ that only worked on a list of pre-approved sites wouldn't be much use. See
 **From source:**
 
 ```sh
-git clone https://github.com/CarlosGarciaWeb/demo-extension.git
+git clone https://github.com/CarlosGarciaWeb/demo-training-ext.git
 ```
 
 Then open `chrome://extensions`, turn on **Developer mode**, click **Load

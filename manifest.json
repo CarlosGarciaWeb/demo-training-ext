@@ -3,7 +3,7 @@
   "name": "Demo Training",
   "version": "1.0.0",
   "description": "Build and play guided tooltip tours for product demos.",
-  "homepage_url": "https://github.com/CarlosGarciaWeb/demo-extension",
+  "homepage_url": "https://github.com/CarlosGarciaWeb/demo-training-ext",
   "author": { "email": "carlos@cgdigitalpr.com" },
   "permissions": ["storage", "tabs", "sidePanel", "webNavigation", "scripting"],
   "host_permissions": ["<all_urls>"],
