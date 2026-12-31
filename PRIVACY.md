@@ -1,6 +1,6 @@
 # Demo Training — Privacy Policy
 
-_Last updated: December 16, 2026_
+_Last updated: December 30, 2026_
 
 Demo Training is a Chrome extension that lets you build and play guided tooltip
 tours for product demos. It is designed so that **your data stays on your own
@@ -121,6 +121,14 @@ or key.
 Uninstalling the extension, or deleting tours from the side panel, removes
 all stored data. The developer holds no copies. Data you sent to an AI provider
 through AI writing is held under that provider's own retention terms.
+
+## Limited Use
+
+Demo Training's use of information received from Google APIs, and of any other
+user data, will adhere to the Chrome Web Store User Data Policy, including the
+Limited Use requirements. Data is used only for the features described here. It
+is never sold, never used for advertising or to judge anyone's
+creditworthiness, and never read by the developer.
 
 ## Contact
 

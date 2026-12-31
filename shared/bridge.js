@@ -35,10 +35,10 @@ const BRIDGE = {
   protocol: 2,
   // First entry: the unpacked copy in ~/Documents/ChromeExtensions (Chrome
   // derives that ID from the folder path, so moving a folder changes it).
-  // Add the Chrome Web Store IDs once they're published; for Demo Training's
-  // ID, also in Call Helper's manifest (web_accessible_resources).
-  demoTrainingIds: ['koimfmlnmhheamncgfhdhibmdkpfhdop'],
-  callHelperIds: ['ammnboikfoknfdknobailnddnddfdkbp'],
+  // Second entry: the Chrome Web Store copy. Demo Training's IDs are also in
+  // Call Helper's manifest (web_accessible_resources).
+  demoTrainingIds: ['koimfmlnmhheamncgfhdhibmdkpfhdop', 'bidenbkeilipcokjflacfmemjldbeaap'],
+  callHelperIds: ['ammnboikfoknfdknobailnddnddfdkbp', 'fkjpjlbfilhpegabncnoimpogodcafie'],
   // Call Helper's page that Demo Training shows in its side panel strip.
   embedPath: 'sidepanel/panel.html?embed=dt',
   messages: {
